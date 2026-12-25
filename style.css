@@ -1,0 +1,783 @@
+
+/* =================================
+   HABIT BLOOM - COMPLETE CSS
+================================= */
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f7ee;
+    color: #344b37;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #527b59, #79a77b);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Container */
+
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Common Sections */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #416b49;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 8px;
+}
+
+/* Welcome Section */
+
+.welcome {
+    background: linear-gradient(135deg, #dcebd8, #f8e8ed);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.welcome h2 {
+    font-size: 27px;
+}
+
+#current-date {
+    margin-top: 12px;
+    color: #527b59;
+    font-weight: bold;
+}
+
+/* Progress Section */
+
+.progress-section {
+    border-left: 6px solid #78a878;
+}
+
+.progress-section p {
+    margin-top: 12px;
+}
+
+/* Progress Bar */
+
+.progress-bar {
+    background-color: #e5eee2;
+    height: 14px;
+    border-radius: 20px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #438b59;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* Routine Heading */
+
+.routine-heading {
+    color: #527b59;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e1eddd;
+    font-size: 20px;
+}
+
+/* Habit Cards */
+
+.habit {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f5f8f2;
+    border: 1px solid #e5eee2;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.habit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* Habit Text */
+
+.habit span {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    gap: 5px;
+}
+
+.habit small {
+    color: #829080;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+/* Default Red Button */
+
+.habit button {
+    background-color: #e35d5b;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    min-width: 110px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.habit button:hover {
+    background-color: #c94444;
+}
+
+/* Completed Green Button */
+
+.habit button.completed {
+    background-color: #438b59;
+}
+
+.habit button.completed:hover {
+    background-color: #347247;
+}
+
+/* Plant Section */
+
+.plant-section {
+    text-align: center;
+    background: linear-gradient(135deg, #e4f1df, #f9e9ef);
+}
+
+.plant {
+    font-size: 75px;
+    margin: 20px;
+    transition: 0.4s;
+}
+
+.plant-message {
+    color: #527b59;
+    font-weight: bold;
+}
+
+/* Motivation Section */
+
+.motivation {
+    text-align: center;
+    background-color: #fff2f4;
+    border-left: 6px solid #e6a0ad;
+}
+
+.motivation h2 {
+    color: #a65d70;
+}
+
+.motivation p {
+    color: #79525e;
+}
+
+/* Footer */
+
+footer {
+    background-color: #527b59;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    main {
+        width: 93%;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .habit {
+        padding: 12px;
+    }
+
+    .habit button {
+        min-width: 95px;
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .routine-heading {
+        font-size: 18px;
+    }
+
+}
+
+/* Add Habit Section */
+
+.habit-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.habit-form input {
+    flex: 1;
+    min-width: 140px;
+    padding: 12px;
+    border: 1px solid #cbdcc7;
+    border-radius: 8px;
+    outline: none;
+}
+
+.habit-form input:focus {
+    border-color: #638e67;
+}
+
+#add-habit-btn {
+    background: #638e67;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#custom-habits {
+    margin-top: 15px;
+}
+
+/* Weekly Calendar */
+
+.weekly-calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.calendar-day {
+    background: #f1f7ee;
+    text-align: center;
+    padding: 12px 4px;
+    border-radius: 10px;
+}
+
+.calendar-day strong {
+    display: block;
+    color: #527b59;
+}
+
+.calendar-day span {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.calendar-day.today {
+    border: 2px solid #638e67;
+}
+
+.calendar-day.done {
+    background: #dcebd8;
+}
+
+/* Streak Counter */
+
+.streak-section {
+    text-align: center;
+    background: linear-gradient(135deg, #fff0e5, #fff7ed);
+}
+
+.streak-number {
+    font-size: 40px;
+    color: #e07840;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.streak-number span:last-child {
+    font-size: 18px;
+}
+
+@media (max-width: 500px) {
+    .weekly-calendar {
+        gap: 4px;
+    }
+
+    .calendar-day {
+        padding: 8px 2px;
+    }
+
+    .calendar-day span {
+        font-size: 10px;
+    }
+}
+
+.delete-btn {
+    background-color: #e53935;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.delete-btn:hover {
+    background-color: #b71c1c;
+}
+
+body {
+    background-image: url("background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* BEAUTIFUL TRANSPARENT BACKGROUND EFFECT */
+
+body {
+    background-image: url("./background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #f1f7ee;
+}
+
+/* All main sections */
+section {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Welcome section */
+.welcome {
+    background: rgba(255, 240, 245, 0.78);
+}
+
+/* Habit cards */
+.habit {
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Plant section */
+.plant-section {
+    background: rgba(228, 241, 223, 0.78);
+}
+
+/* Motivation section */
+.motivation {
+    background: rgba(255, 242, 244, 0.78);
+}
+
+/* Progress section */
+.progress-section {
+    background: rgba(255, 255, 255, 0.75);
+}
+
+/* Weekly calendar */
+.calendar-day {
+    background: rgba(241, 247, 238, 0.8);
+}
+
+/* Streak section */
+.streak-section {
+    background: rgba(255, 240, 229, 0.8);
+}
+
+/* Add habit section */
+.add-habit-section {
+    background: rgba(255, 255, 255, 0.78);
+}
+
+/* EXTRA TRANSPARENT GLASS DESIGN */
+
+section,
+.welcome,
+.progress-section,
+.plant-section,
+.motivation,
+.streak-section,
+.add-habit-section {
+    background: rgba(255, 255, 255, 0.30) !important;
+    backdrop-filter: blur(2px) !important;
+    -webkit-backdrop-filter: blur(2px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.45) !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08) !important;
+}
+
+.habit {
+    background: rgba(255, 255, 255, 0.25) !important;
+    backdrop-filter: blur(2px) !important;
+    -webkit-backdrop-filter: blur(2px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+.calendar-day {
+    background: rgba(255, 255, 255, 0.30) !important;
+}
+
+header,
+footer {
+    background: rgba(50, 100, 65, 0.75) !important;
+}
+
+h2,
+.habit span,
+p {
+    color: #294a32;
+}
+.motivation {
+    background: rgba(255, 255, 255, 0.75) !important;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.motivation h2 {
+    color: #14532d !important;
+    font-weight: 900 !important;
+    font-size: 30px;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.15);
+}
+
+.motivation p {
+    color: #c2185b !important;
+    font-weight: 800 !important;
+    font-size: 23px;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}/* ADD YOUR OWN HABIT SECTION */
+.add-habit-section {
+    min-height: 280px !important;
+    padding: 35px 25px !important;
+    margin: 30px auto !important;
+    border-radius: 22px !important;
+    background: rgba(255, 255, 255, 0.85) !important;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.add-habit-section h2 {
+    color: #176b45 !important;
+    font-size: 28px !important;
+    font-weight: 900 !important;
+    margin-bottom: 25px;
+}
+
+#habit-name,
+#habit-time {
+    width: 80%;
+    max-width: 350px;
+    padding: 14px;
+    margin: 10px;
+    border: 2px solid #a5d6a7;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+#habit-name:focus,
+#habit-time:focus {
+    border-color: #e91e63;
+}
+
+#add-habit-btn {
+    background: linear-gradient(135deg, #ff4081, #e91e63);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px;
+    box-shadow: 0 5px 12px rgba(233, 30, 99, 0.25);
+}
+
+#add-habit-btn:hover {
+    background: #c2185b;
+    transform: translateY(-2px);
+}/* WEEKLY CALENDAR */
+.streak-section {
+    padding: 30px 20px !important;
+    background: rgba(255, 255, 255, 0.85) !important;
+    border-radius: 22px;
+}
+
+#weekly-calendar {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.calendar-day {
+    background: #ffffff !important;
+    border: 2px solid #b7dfc2;
+    border-radius: 12px;
+    padding: 15px 5px !important;
+    min-height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    color: #245c3b;
+}
+
+.calendar-day.completed {
+    background: #b9edc8 !important;
+    border-color: #269653;
+    color: #14532d;
+}
+
+@media (max-width: 600px) {
+    #weekly-calendar {
+        gap: 4px;
+    }
+
+    .calendar-day {
+        padding: 8px 2px !important;
+        font-size: 12px;
+    }
+}/* REMOVE EXTRA BACKGROUNDS FROM TEXT SECTIONS */
+
+.add-habit-section,
+.streak-section,
+.motivation,
+.welcome,
+.progress-section,
+.plant-section {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* ALL HEADINGS */
+h1, h2, h3 {
+    color: #14532d !important;
+    font-weight: 900 !important;
+    text-shadow: 1px 2px 3px rgba(255, 255, 255, 0.8);
+}
+
+/* ALL NORMAL TEXT */
+p,
+label,
+.habit span,
+.calendar-day,
+.plant-message {
+    color: #244b32 !important;
+    font-weight: 700 !important;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.8);
+}
+
+/* ADD YOUR OWN HABIT HEADING */
+.add-habit-section h2 {
+    color: #d81b60 !important;
+    font-size: 28px !important;
+}
+
+/* MOTIVATIONAL QUOTE */
+.motivation p {
+    color: #c2185b !important;
+    font-weight: 900 !important;
+}
+.custom-footer {
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 30px;
+    background: transparent !important;
+    color: #e91e63 !important;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-shadow: 1px 2px 4px white;
+}
+/* DARK BLUE TEXT FOR WEBSITE */
+
+h1, h2, h3 {
+    color: #0B1F4D !important;
+    font-weight: 900 !important;
+    text-shadow: 1px 2px 3px rgba(255, 255, 255, 0.7);
+}
+
+p,
+label,
+.habit span,
+.calendar-day,
+.plant-message {
+    color: #142D5E !important;
+    font-weight: 700 !important;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.8);
+}
+
+/* FOOTER */
+.custom-footer h3,
+.custom-footer p {
+    color: #0B1F4D !important;
+    font-weight: 900 !important;
+}
+/* DASHBOARD DESIGN */
+
+.dashboard-section {
+    text-align: center;
+    padding: 30px 20px;
+    margin: 25px auto;
+    background: transparent !important;
+}
+
+.dashboard-section > h2 {
+    color: #0B1F4D !important;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.dashboard-section > p {
+    color: #142D5E !important;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.dashboard-card {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 25px 15px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    border: 2px solid rgba(255,255,255,0.8);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-card h3 {
+    color: #142D5E !important;
+    font-size: 17px;
+}
+
+.dashboard-card h2 {
+    color: #e91e63 !important;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+@media (max-width: 650px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+.navigation {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.dashboard-link {
+    display: inline-block;
+    background: #ff69a6;
+    color: white !important;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.dashboard-link:hover {
+    background: #28b463;
+    color: white !important;
+    transform: scale(1.05);
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px auto;
+}
+
+.navigation .dashboard-link {
+    display: inline-block;
+    background: #ff69a6;
+    color: white !important;
+    text-decoration: none;
+    padding: 13px 23px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navigation .dashboard-link:hover {
+    background: #28b463;
+    transform: translateY(-3px);
+}
+
+

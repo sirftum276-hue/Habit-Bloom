@@ -1,0 +1,224 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url("background.png") center/cover fixed no-repeat;
+    color: #142D5E;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+.achievements-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* Header */
+
+.page-header {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.page-header h1 {
+    font-size: 38px;
+    color: #0B1F4D;
+    font-weight: 900;
+    margin-bottom: 12px;
+    text-shadow: 1px 2px 4px white;
+}
+
+.page-header p {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 22px;
+    text-shadow: 1px 1px 3px white;
+}
+
+.back-button,
+.dashboard-button {
+    display: inline-block;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.back-button {
+    background: #ff69a6;
+}
+
+.dashboard-button {
+    background: #36b879;
+}
+
+.back-button:hover {
+    background: #e8438a;
+    transform: translateY(-3px);
+}
+
+.dashboard-button:hover {
+    background: #21965d;
+    transform: translateY(-3px);
+}
+
+/* Welcome Section */
+
+.achievement-welcome {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(8px);
+    text-align: center;
+    padding: 30px;
+    border-radius: 22px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.achievement-welcome h2 {
+    color: #0B1F4D;
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.achievement-welcome p {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#unlocked-count {
+    display: inline-block;
+    background: #ffe0ed;
+    color: #d63384;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 18px;
+}
+
+/* Achievement Cards */
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.achievement-card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(8px);
+    border-radius: 22px;
+    padding: 28px 18px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.achievement-card:hover {
+    transform: translateY(-7px);
+}
+
+.achievement-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+    color: #0B1F4D;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.achievement-card p {
+    color: #142D5E;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.achievement-card span {
+    display: inline-block;
+    padding: 9px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    background: #ffe0e0;
+    color: #c62828;
+}
+
+/* Unlocked Achievement */
+
+.achievement-card.unlocked {
+    background: rgba(218, 255, 230, 0.95);
+    border: 2px solid #36c879;
+}
+
+.achievement-card.unlocked span {
+    background: #36c879;
+    color: white;
+}
+
+.achievement-card.unlocked .achievement-icon {
+    animation: celebration 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes celebration {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.12);
+    }
+}
+
+/* Footer */
+
+.page-footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #0B1F4D;
+    text-shadow: 1px 1px 3px white;
+}
+
+.page-footer h3 {
+    margin-bottom: 8px;
+    font-weight: 900;
+}
+
+.page-footer p {
+    font-weight: bold;
+}
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 12px;
+    }
+
+    .page-header h1 {
+        font-size: 28px;
+    }
+
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-welcome {
+        padding: 20px;
+    }
+}

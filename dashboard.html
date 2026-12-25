@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Bloom - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+            <h1>🌸 Habit Bloom Dashboard</h1>
+            <p>Track your daily progress and celebrate your growth!</p>
+
+            <a href="index.html" class="back-button">
+                ← Back to Habit Tracker
+            </a>
+        </header>
+
+        <section class="welcome-card">
+            <h2>Welcome to Your Dashboard! 💗</h2>
+            <p id="dashboard-date"></p>
+            <p>Small daily habits lead to long-term growth.</p>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card pink-card">
+                <div class="stat-icon">📋</div>
+                <h3>Total Habits</h3>
+                <p id="total-habits">0</p>
+            </div>
+
+            <div class="stat-card green-card">
+                <div class="stat-icon">✅</div>
+                <h3>Completed</h3>
+                <p id="completed-habits">0</p>
+            </div>
+
+            <div class="stat-card orange-card">
+                <div class="stat-icon">⏳</div>
+                <h3>Pending</h3>
+                <p id="pending-habits">0</p>
+            </div>
+
+            <div class="stat-card purple-card">
+                <div class="stat-icon">🔥</div>
+                <h3>Daily Streak</h3>
+                <p id="streak-count">0 Days</p>
+            </div>
+
+        </section>
+
+        <section class="progress-card">
+            <h2>Today's Progress 🌱</h2>
+
+            <div class="progress-info">
+                <span>Daily Completion</span>
+                <span id="progress-percentage">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+            <p id="progress-message">Start completing your habits!</p>
+        </section>
+
+        <section class="details-card">
+            <h2>Today's Habit Summary 📝</h2>
+
+            <div id="habit-summary">
+                <p>Loading your habits...</p>
+            </div>
+        </section>
+
+        <section class="weekly-card">
+            <h2>Weekly Activity 📅</h2>
+            <div id="weekly-summary"></div>
+        </section>
+
+        <footer class="dashboard-footer">
+            <h3>Made with 💗 by Saman Bashir & Fellows</h3>
+            <p>Habit Bloom - Daily Habit Tracker 🌸</p>
+        </footer>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

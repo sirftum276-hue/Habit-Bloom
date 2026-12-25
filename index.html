@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Habit Bloom - Daily Habit Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header class="header">
+
+        <h1>🌸 Habit Bloom</h1>
+
+        <p>Build Good Habits, Grow a Better You!</p>
+
+        <!-- Navigation Buttons -->
+        <div class="navigation">
+
+            <a href="./dashboard.html" class="dashboard-link">
+                📊 Open Dashboard
+            </a>
+
+            <a href="./achievements.html" class="dashboard-link">
+                🏆 My Achievements
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- Welcome -->
+    <section class="welcome-section">
+
+        <h2>Welcome to Your Daily Routine 🌿</h2>
+
+        <p id="current-date"></p>
+
+    </section>
+
+
+    <!-- Progress -->
+    <section class="progress-section">
+
+        <h2>Today's Progress</h2>
+
+        <p id="progress-text">0% Completed</p>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+    </section>
+
+
+    <!-- Plant -->
+    <section class="plant-section">
+
+        <div class="plant">🌱</div>
+
+        <h2>Your Habit Plant</h2>
+
+        <p class="plant-message">
+            Complete your habits and watch your plant grow!
+        </p>
+
+    </section>
+
+
+    <!-- Morning Routine -->
+    <section class="habit-section">
+
+        <h2>🌅 Morning Routine</h2>
+
+        <div class="habit" data-id="1">
+            <span>Wake Up - 5:00 AM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="2">
+            <span>Fajr Prayer - Fajr Time</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="3">
+            <span>Quran Tilawat - 5:30 AM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="4">
+            <span>Drink Water - 6:00 AM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="5">
+            <span>Morning Exercise - 6:30 AM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="6">
+            <span>Healthy Breakfast - 7:30 AM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+    </section>
+
+
+    <!-- Afternoon Routine -->
+    <section class="habit-section">
+
+        <h2>☀️ Afternoon Routine</h2>
+
+        <div class="habit" data-id="7">
+            <span>Zuhr Prayer - Zuhr Time</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="8">
+            <span>Study Time - 2:00 PM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="9">
+            <span>Reading Books - 3:00 PM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="10">
+            <span>Mobile Break - 4:00 PM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="17">
+            <span>Tuition Time - 4:30 PM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="11">
+            <span>Asr Prayer - Asr Time</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+    </section>
+
+
+    <!-- Evening Routine -->
+    <section class="habit-section">
+
+        <h2>🌇 Evening Routine</h2>
+
+        <div class="habit" data-id="18">
+            <span>Cooking / Kitchen Work - 6:00 PM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="12">
+            <span>Maghrib Prayer - Maghrib Time</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="13">
+            <span>Evening Quran Tilawat - 7:00 PM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="14">
+            <span>Isha Prayer - Isha Time</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="15">
+            <span>Prepare for Tomorrow - 9:00 PM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+        <div class="habit" data-id="16">
+            <span>Sleep Early - 10:00 PM</span>
+            <button class="complete-btn">Complete</button>
+        </div>
+
+    </section>
+
+
+    <!-- Add Your Own Habit -->
+    <section class="add-habit-section">
+
+        <h2>🌷 Add Your Own Habit</h2>
+
+        <div id="custom-habits"></div>
+
+        <div class="habit-inputs">
+
+            <input
+                type="text"
+                id="habit-name"
+                placeholder="Enter your habit name"
+            >
+
+            <input
+                type="text"
+                id="habit-time"
+                placeholder="Enter time (e.g. 5:00 PM)"
+            >
+
+            <button id="add-habit-btn">
+                Add Habit
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Weekly Progress -->
+    <section class="weekly-section">
+
+        <h2>📅 Weekly Progress</h2>
+
+        <p>Check your habit progress during the week.</p>
+
+        <div id="weekly-calendar"></div>
+
+    </section>
+
+
+    <!-- Daily Streak -->
+    <section class="streak-section">
+
+        <h2>🔥 Daily Streak</h2>
+
+        <p id="streak-count">0 Days Streak</p>
+
+        <p>Keep completing your habits every day!</p>
+
+    </section>
+
+
+    <!-- Motivation -->
+    <section class="motivation-section">
+
+        <h2>💖 Daily Motivation</h2>
+
+        <p>
+            "Small daily improvements lead to amazing results."
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="custom-footer">
+
+        <h3>Made with 💗 by Saman Bashir & Fellows</h3>
+
+        <p>Habit Bloom - Daily Habit Tracker 🌸</p>
+
+    </footer>
+
+</div>
+
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

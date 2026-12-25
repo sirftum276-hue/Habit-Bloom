@@ -1,0 +1,258 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url("background.png") center/cover fixed no-repeat;
+    color: #142D5E;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+.dashboard-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.dashboard-header {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.dashboard-header h1 {
+    color: #0B1F4D;
+    font-size: 38px;
+    font-weight: 900;
+    text-shadow: 1px 2px 4px white;
+    margin-bottom: 12px;
+}
+
+.dashboard-header p {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px white;
+}
+
+.back-button {
+    display: inline-block;
+    text-decoration: none;
+    background: #ff69a6;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #e8438a;
+    transform: translateY(-3px);
+}
+
+.welcome-card,
+.progress-card,
+.details-card,
+.weekly-card {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.welcome-card {
+    text-align: center;
+}
+
+.welcome-card h2,
+.progress-card h2,
+.details-card h2,
+.weekly-card h2 {
+    color: #0B1F4D;
+    margin-bottom: 15px;
+    font-weight: 900;
+}
+
+.welcome-card p {
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    padding: 25px 15px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+}
+
+.pink-card {
+    background: rgba(255, 182, 213, 0.92);
+}
+
+.green-card {
+    background: rgba(170, 240, 195, 0.92);
+}
+
+.orange-card {
+    background: rgba(255, 218, 160, 0.92);
+}
+
+.purple-card {
+    background: rgba(218, 195, 255, 0.92);
+}
+
+.stat-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.stat-card h3 {
+    color: #0B1F4D;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    color: #0B1F4D;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #e5e5e5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff69a6, #36c879);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+#progress-message {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.habit-summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 12px;
+    padding: 13px 16px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.status-done {
+    color: #159447;
+}
+
+.status-pending {
+    color: #e84343;
+}
+
+#weekly-summary {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.week-day {
+    background: rgba(255, 182, 213, 0.75);
+    padding: 15px 5px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.week-day.completed {
+    background: rgba(170, 240, 195, 0.9);
+}
+
+.week-day strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.dashboard-footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #0B1F4D;
+    text-shadow: 1px 1px 3px white;
+}
+
+.dashboard-footer h3 {
+    margin-bottom: 8px;
+    font-weight: 900;
+}
+
+.dashboard-footer p {
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 12px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 27px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 18px 8px;
+    }
+
+    #weekly-summary {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .habit-summary-item {
+        font-size: 13px;
+    }
+}
